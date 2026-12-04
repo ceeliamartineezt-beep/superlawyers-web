@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>SUPER.LAWYERS</title>
+  <link>https://superlawyers.blog/</link>
+  <description>Derecho explicado con claridad.</description>
+  <language>es-es</language>
+  <atom:link href="https://superlawyers.blog/feed.xml" rel="self" type="application/rss+xml"/>
+  
+  <item>
+    <title>Despido improcedente: cuánto te corresponde y cómo calcularlo paso a paso</title>
+    <link>https://superlawyers.blog/articulo/despido-improcedente-indemnizacion-como-calcularla</link>
+    <guid>https://superlawyers.blog/articulo/despido-improcedente-indemnizacion-como-calcularla</guid>
+    <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Derecho Laboral</category>
+    <description>33 días por año trabajado, un tope de 24 mensualidades y un plazo de 20 días que no perdona. Te explicamos la fórmula con un ejemplo real.</description>
+  </item>
+  
+  <item>
+    <title>Legítima defensa: cuándo es legal defenderse según el Código Penal</title>
+    <link>https://superlawyers.blog/articulo/legitima-defensa-cuando-es-legal-defenderse</link>
+    <guid>https://superlawyers.blog/articulo/legitima-defensa-cuando-es-legal-defenderse</guid>
+    <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Derecho Penal</category>
+    <description>No basta con que te ataquen. La ley exige tres requisitos y la proporcionalidad lo decide casi todo. Así funciona la eximente del artículo 20.4.</description>
+  </item>
+  
+  <item>
+    <title>Fianza del alquiler: cuánto pueden pedirte y cuándo deben devolvértela</title>
+    <link>https://superlawyers.blog/articulo/fianza-alquiler-cuanto-pueden-pedirte-y-cuando-la-devuelven</link>
+    <guid>https://superlawyers.blog/articulo/fianza-alquiler-cuanto-pueden-pedirte-y-cuando-la-devuelven</guid>
+    <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Derecho Civil</category>
+    <description>Una mensualidad de fianza, un máximo de dos de garantía adicional y un mes para devolverla. Lo que dice la Ley de Arrendamientos Urbanos.</description>
+  </item>
+  
+  <item>
+    <title>Cómo recurrir una multa de tráfico paso a paso</title>
+    <link>https://superlawyers.blog/articulo/como-recurrir-una-multa-de-trafico-paso-a-paso</link>
+    <guid>https://superlawyers.blog/articulo/como-recurrir-una-multa-de-trafico-paso-a-paso</guid>
+    <pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Derecho Administrativo</category>
+    <description>Pagar con descuento, presentar alegaciones o recurrir: qué opción te conviene, qué plazos tienes y cuándo prescribe la infracción.</description>
+  </item>
+  
+  <item>
+    <title>Ya no puedes demandar sin intentar negociar antes: así funcionan los MASC</title>
+    <link>https://superlawyers.blog/articulo/ley-eficiencia-justicia-masc-requisito-previo-demanda</link>
+    <guid>https://superlawyers.blog/articulo/ley-eficiencia-justicia-masc-requisito-previo-demanda</guid>
+    <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Actualidad Jurídica</category>
+    <description>La Ley Orgánica 1/2025 de eficiencia de la Justicia obliga a intentar un acuerdo antes de acudir a los tribunales civiles. Qué cambia y a quién afecta.</description>
+  </item>
+  
+  <item>
+    <title>Qué hacer si te detienen: tus derechos, uno por uno</title>
+    <link>https://superlawyers.blog/articulo/que-hacer-si-te-detienen-derechos-del-detenido</link>
+    <guid>https://superlawyers.blog/articulo/que-hacer-si-te-detienen-derechos-del-detenido</guid>
+    <pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Guías Jurídicas</category>
+    <description>Guardar silencio, pedir abogado, avisar a un familiar y el plazo máximo de 72 horas. La guía práctica que esperas no necesitar nunca.</description>
+  </item>
+  
+  <item>
+    <title>Heredar deudas: cómo aceptar o renunciar a una herencia sin llevarte sustos</title>
+    <link>https://superlawyers.blog/articulo/aceptar-o-renunciar-herencia-evitar-heredar-deudas</link>
+    <guid>https://superlawyers.blog/articulo/aceptar-o-renunciar-herencia-evitar-heredar-deudas</guid>
+    <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Derecho Civil</category>
+    <description>Aceptación pura, a beneficio de inventario o renuncia. Te explicamos qué implica cada opción y cuándo conviene cada una.</description>
+  </item>
+  
+  <item>
+    <title>10 latinajos que usan los abogados (y qué significan de verdad)</title>
+    <link>https://superlawyers.blog/articulo/latinajos-juridicos-que-significan</link>
+    <guid>https://superlawyers.blog/articulo/latinajos-juridicos-que-significan</guid>
+    <pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
+    <category>Curiosidades Legales</category>
+    <description>In dubio pro reo, non bis in idem, pacta sunt servanda… El latín sigue vivo en los tribunales. Te traducimos los más usados.</description>
+  </item>
+  
+</channel>
+</rss>
